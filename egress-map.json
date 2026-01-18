@@ -1,0 +1,38 @@
+{
+  "principle": "Action may exit. No path is preferred.",
+  "egress": [
+    {
+      "label": "Text / Writing",
+      "hint": "External writing environments",
+      "examples": [
+        "https://docs.google.com",
+        "https://www.notion.so",
+        "https://overleaf.com"
+      ]
+    },
+    {
+      "label": "Images",
+      "hint": "Image generation or editing tools",
+      "examples": [
+        "https://openai.com",
+        "https://midjourney.com"
+      ]
+    },
+    {
+      "label": "Code",
+      "hint": "Development environments",
+      "examples": [
+        "https://github.com",
+        "https://replit.com"
+      ]
+    },
+    {
+      "label": "Research",
+      "hint": "Search and academic tools",
+      "examples": [
+        "https://scholar.google.com",
+        "https://semantic-scholar.org"
+      ]
+    }
+  ]
+}
